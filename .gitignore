@@ -1,0 +1,14 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.DS_Store
+
+# Dataset files (avoid uploading raw Kaggle data)
+data/*.csv
+
+# Generated model files
+models/*.joblib
+models/*.pkl
