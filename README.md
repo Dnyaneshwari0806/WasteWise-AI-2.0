@@ -146,6 +146,29 @@ python tests/test_prediction.py
 - Introduce explainable AI to understand prediction factors.
 - Add verified sustainability impact calculations.
 
+## Application Screenshots
+
+### Home Dashboard
+![Home Dashboard](screenshots/dashboard.png)
+
+### Food Waste Prediction
+![Prediction Page](screenshots/prediction.png)
+
+### Analytics
+![Analytics Dashboard](screenshots/analytics.png)
+
+### Smart Recommendations
+![Recommendations](screenshots/recommendations.png)
+
+### Model Performance
+![Model Performance](screenshots/model_evaluation.png)
+
+### actual_predicted
+![actual_predicted](screenshots/actual_predicted.png)
+
+### sustainablity
+![sustainablity](screenshots/sustainablity.png)
+
 ## Project Impact
 
 WasteWise AI aims to support sustainable food management by helping kitchen operators make better preparation decisions, monitor predicted waste, and identify opportunities for improvement.
