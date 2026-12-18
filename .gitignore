@@ -12,3 +12,9 @@ data/*.csv
 # Generated model files
 models/*.joblib
 models/*.pkl
+
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
